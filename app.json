@@ -38,8 +38,35 @@
             "backgroundColor": "#000000"
           }
         }
+      ],
+      ["expo-camera", { "cameraPermission": "Allow app to access camera" }],
+      [
+        "expo-image-picker",
+        { "photosPermission": "Allow app to access photos" }
+      ],
+      [
+        "expo-location",
+        { "locationWhenInUsePermission": "Allow app to access location" }
       ]
     ],
+    "android": {
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.ACCESS_FINE_LOCATION"
+      ],
+      "config": {
+        "googleMaps": {
+          "apiKey": "YOUR_GOOGLE_MAPS_API_KEY"
+        }
+      }
+    },
+    "ios": {
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Allow app to access location"
+      }
+    },
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
